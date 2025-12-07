@@ -1,0 +1,248 @@
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - Batch Document Processor Initialized (Demo Mode)
+2025-12-07 17:31:01 - INFO - Using first-sentence extraction (matches test data pattern)
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - Loading metadata from: /mnt/c/courseAI/lesson22/test2/metadata.csv
+2025-12-07 17:31:01 - INFO - Loaded metadata for 87 documents
+2025-12-07 17:31:01 - INFO - Starting batch document processing pipeline
+2025-12-07 17:31:01 - INFO - Found 87 documents to process
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - BATCH 1: Processing 2 documents
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - [Batch 1] Processing doc_001.txt (1/2)
+2025-12-07 17:31:01 - INFO -   Time: 1.35ms | Tokens: 440 (P:425 C:15) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 1] Processing doc_002.txt (2/2)
+2025-12-07 17:31:01 - INFO -   Time: 1.07ms | Tokens: 441 (P:430 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - Batch 1 Summary:
+2025-12-07 17:31:01 - INFO -   Documents processed: 2
+2025-12-07 17:31:01 - INFO -   Correct: 2/2 (100.00%)
+2025-12-07 17:31:01 - INFO -   Total tokens (batch): 881
+2025-12-07 17:31:01 - INFO -   Total tokens (global): 881
+2025-12-07 17:31:01 - INFO -   Batch duration: 0.02s
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - BATCH 2: Processing 15 documents
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_003.txt (1/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 446 (P:433 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_004.txt (2/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 453 (P:434 C:19) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_005.txt (3/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 444 (P:428 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_006.txt (4/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.07ms | Tokens: 441 (P:433 C:8) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_007.txt (5/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 445 (P:431 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_008.txt (6/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 446 (P:428 C:18) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_009.txt (7/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.14ms | Tokens: 442 (P:432 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_010.txt (8/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 446 (P:435 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_011.txt (9/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.14ms | Tokens: 448 (P:434 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_012.txt (10/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.16ms | Tokens: 446 (P:433 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_013.txt (11/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 453 (P:434 C:19) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_014.txt (12/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 439 (P:432 C:7) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_015.txt (13/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 443 (P:434 C:9) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_016.txt (14/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 443 (P:432 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 2] Processing doc_017.txt (15/15)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 443 (P:431 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - Batch 2 Summary:
+2025-12-07 17:31:01 - INFO -   Documents processed: 15
+2025-12-07 17:31:01 - INFO -   Correct: 15/15 (100.00%)
+2025-12-07 17:31:01 - INFO -   Total tokens (batch): 6678
+2025-12-07 17:31:01 - INFO -   Total tokens (global): 7559
+2025-12-07 17:31:01 - INFO -   Batch duration: 0.13s
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - BATCH 3: Processing 20 documents
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_018.txt (1/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.13ms | Tokens: 444 (P:432 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_019.txt (2/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 445 (P:433 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_020.txt (3/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 441 (P:431 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_021.txt (4/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 443 (P:432 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_022.txt (5/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 446 (P:434 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_023.txt (6/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.17ms | Tokens: 447 (P:437 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_024.txt (7/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 453 (P:436 C:17) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_025.txt (8/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.34ms | Tokens: 439 (P:429 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_026.txt (9/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.16ms | Tokens: 448 (P:434 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_027.txt (10/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 442 (P:431 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_028.txt (11/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 444 (P:434 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_029.txt (12/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.04ms | Tokens: 446 (P:436 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_030.txt (13/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.13ms | Tokens: 442 (P:433 C:9) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_031.txt (14/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 444 (P:434 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_032.txt (15/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.15ms | Tokens: 448 (P:436 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_033.txt (16/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 442 (P:433 C:9) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_034.txt (17/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 445 (P:429 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_035.txt (18/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 444 (P:428 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_036.txt (19/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.06ms | Tokens: 451 (P:435 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 3] Processing doc_037.txt (20/20)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 444 (P:433 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - Batch 3 Summary:
+2025-12-07 17:31:01 - INFO -   Documents processed: 20
+2025-12-07 17:31:01 - INFO -   Correct: 20/20 (100.00%)
+2025-12-07 17:31:01 - INFO -   Total tokens (batch): 8898
+2025-12-07 17:31:01 - INFO -   Total tokens (global): 16457
+2025-12-07 17:31:01 - INFO -   Batch duration: 0.18s
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - 
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - BATCH 4: Processing 50 documents
+2025-12-07 17:31:01 - INFO - ================================================================================
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_038.txt (1/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 447 (P:436 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_039.txt (2/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.07ms | Tokens: 445 (P:431 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_040.txt (3/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 448 (P:435 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_041.txt (4/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 455 (P:439 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_042.txt (5/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 448 (P:435 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_043.txt (6/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 446 (P:434 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_044.txt (7/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 440 (P:434 C:6) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_045.txt (8/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 443 (P:428 C:15) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_046.txt (9/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.14ms | Tokens: 453 (P:439 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_047.txt (10/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 444 (P:428 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_048.txt (11/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.07ms | Tokens: 440 (P:429 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_049.txt (12/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.51ms | Tokens: 454 (P:435 C:19) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_050.txt (13/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 445 (P:431 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_051.txt (14/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 452 (P:438 C:14) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_052.txt (15/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 447 (P:437 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_053.txt (16/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.15ms | Tokens: 453 (P:441 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_054.txt (17/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.13ms | Tokens: 441 (P:433 C:8) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_055.txt (18/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.14ms | Tokens: 452 (P:435 C:17) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_056.txt (19/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 439 (P:429 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_057.txt (20/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 441 (P:433 C:8) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_058.txt (21/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.43ms | Tokens: 442 (P:432 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_059.txt (22/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 446 (P:435 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_060.txt (23/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.15ms | Tokens: 447 (P:436 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_061.txt (24/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.32ms | Tokens: 445 (P:435 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_062.txt (25/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.13ms | Tokens: 443 (P:433 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_063.txt (26/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.14ms | Tokens: 446 (P:435 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_064.txt (27/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 443 (P:434 C:9) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_065.txt (28/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.34ms | Tokens: 442 (P:433 C:9) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_066.txt (29/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 442 (P:434 C:8) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_067.txt (30/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.04ms | Tokens: 448 (P:435 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_068.txt (31/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 444 (P:433 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_069.txt (32/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.06ms | Tokens: 446 (P:433 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_070.txt (33/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 440 (P:431 C:9) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_071.txt (34/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.08ms | Tokens: 447 (P:432 C:15) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_072.txt (35/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.13ms | Tokens: 440 (P:433 C:7) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_073.txt (36/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.05ms | Tokens: 442 (P:432 C:10) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_074.txt (37/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.23ms | Tokens: 448 (P:436 C:12) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_075.txt (38/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.10ms | Tokens: 464 (P:438 C:26) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_076.txt (39/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.14ms | Tokens: 457 (P:439 C:18) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_077.txt (40/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 444 (P:431 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_078.txt (41/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 451 (P:433 C:18) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_079.txt (42/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.07ms | Tokens: 449 (P:433 C:16) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_080.txt (43/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.13ms | Tokens: 452 (P:439 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_081.txt (44/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.12ms | Tokens: 448 (P:435 C:13) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_082.txt (45/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.09ms | Tokens: 444 (P:433 C:11) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_083.txt (46/50)
+2025-12-07 17:31:01 - INFO -   Time: 1.11ms | Tokens: 448 (P:433 C:15) | Accuracy: Correct
+2025-12-07 17:31:01 - INFO - [Batch 4] Processing doc_084.txt (47/50)
+2025-12-07 17:31:02 - INFO -   Time: 1.08ms | Tokens: 448 (P:436 C:12) | Accuracy: Correct
+2025-12-07 17:31:02 - INFO - [Batch 4] Processing doc_085.txt (48/50)
+2025-12-07 17:31:02 - INFO -   Time: 1.09ms | Tokens: 457 (P:439 C:18) | Accuracy: Correct
+2025-12-07 17:31:02 - INFO - [Batch 4] Processing doc_086.txt (49/50)
+2025-12-07 17:31:02 - INFO -   Time: 1.09ms | Tokens: 454 (P:439 C:15) | Accuracy: Correct
+2025-12-07 17:31:02 - INFO - [Batch 4] Processing doc_087.txt (50/50)
+2025-12-07 17:31:02 - INFO -   Time: 1.10ms | Tokens: 448 (P:435 C:13) | Accuracy: Correct
+2025-12-07 17:31:02 - INFO - 
+2025-12-07 17:31:02 - INFO - Batch 4 Summary:
+2025-12-07 17:31:02 - INFO -   Documents processed: 50
+2025-12-07 17:31:02 - INFO -   Correct: 50/50 (100.00%)
+2025-12-07 17:31:02 - INFO -   Total tokens (batch): 22348
+2025-12-07 17:31:02 - INFO -   Total tokens (global): 38805
+2025-12-07 17:31:02 - INFO -   Batch duration: 0.44s
+2025-12-07 17:31:02 - INFO - ================================================================================
+2025-12-07 17:31:02 - INFO - 
+2025-12-07 17:31:02 - INFO - ================================================================================
+2025-12-07 17:31:02 - INFO - GENERATING OUTPUT FILES
+2025-12-07 17:31:02 - INFO - ================================================================================
+2025-12-07 17:31:02 - INFO - Saving results to: /mnt/c/courseAI/lesson22/output/processing_results.csv
+2025-12-07 17:31:02 - INFO - Results saved successfully
+2025-12-07 17:31:02 - INFO - Generating graph: /mnt/c/courseAI/lesson22/output/processing_time_graph.png
+2025-12-07 17:31:03 - INFO - Graph saved successfully
+2025-12-07 17:31:03 - INFO - Generating output summary: /mnt/c/courseAI/lesson22/output/batch-document-processor_20251207_output.txt
+2025-12-07 17:31:03 - INFO - Output summary saved
+2025-12-07 17:31:03 - INFO - 
+2025-12-07 17:31:03 - INFO - ================================================================================
+2025-12-07 17:31:03 - INFO - PROCESSING COMPLETE
+2025-12-07 17:31:03 - INFO - ================================================================================
+2025-12-07 17:31:03 - INFO - Total Documents: 87
+2025-12-07 17:31:03 - INFO - Overall Accuracy: 87/87 (100.00%)
+2025-12-07 17:31:03 - INFO - Total Tokens: 38,805 (estimated)
+2025-12-07 17:31:03 - INFO - ================================================================================

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ChromaDB (vector database - can be regenerated)
+chroma_db/
+drug_side_effect_finder/chroma_db/
+
+# Logs (optional - uncomment if you don't want to commit logs)
+# logs/
+# *.log
+
+# Output files (optional - uncomment if you don't want to commit output)
+# output/
+# *.txt
+# *.csv
+# *.png
+
+# Temporary files
+*.tmp
+*.bak

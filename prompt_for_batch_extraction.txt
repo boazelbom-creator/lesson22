@@ -1,0 +1,19 @@
+create an agent using Python that:
+
+1. Load a corpus of **87 text documents** and a `metadata.csv` file in folder test2 that contains the ground-truth “critical fact” for each document.
+2. Process the documents in **four sequential batches**:
+   - Batch 1: the **first 2** documents.
+   - Batch 2: the **next 15** documents.
+   - Batch 3: the **next 20** documents.
+   - Batch 4: the **final 50** documents.  
+   (Total = 2 + 15 + 20 + 50 = 87)
+3. For every document, **identify the single critical fact sentence** using an LLM call (Anthropic).
+4. **Evaluate accuracy** against `metadata.csv`.
+5. **Measure and record**:
+   - Per-document processing **time (ms)**.
+   - Per-document **token usage** (prompt, completion, total).
+   - **Cumulative tokens** after each document (both global and per-batch).
+6. Output a **table file** with one row per document containing file name, measures and accuracy, order by file name.
+7. Output b **graph file** that show on x axis the document name (from low file number to high) and on y axis the processing time for that document.
+8. the agent will be called from a main.py
+

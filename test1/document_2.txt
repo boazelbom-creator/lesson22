@@ -1,0 +1,3 @@
+Subject: Cybersecurity Threats
+
+Ransomware attacks increased by 95% globally in the past year, making them one of the most severe cybersecurity threats today. These attacks encrypt data and demand payment for its release, often crippling businesses and public services. Organizations are investing heavily in security measures, including multi-factor authentication and zero-trust architectures. However, human error remains a major vulnerability, as phishing emails continue to trick employees into granting access. Governments are introducing stricter regulations to enforce better security practices. The fight against ransomware requires collaboration between technology providers, law enforcement, and end-users to minimize risks.

@@ -1,0 +1,16 @@
+
+
+create an agent named `drug_side_effect_finder` using python that:
+given (a) a directory test3 containing  30 .txt documents and (b) a disease name (e.g., "influenza") that come as an input to the program, finds drug side effects relevant to that disease using two seperate techniques:
+
+1) LLM Full‑Scan Mode (`--mode llm`):
+   • Send the 30 documents to Anthropic (Claude) in manageable batches.
+   • Ask the LLM to search and summarize side effects per disease and return the document names as citations.
+
+2) RAG Mode (`--mode rag`):
+   • Chunk the 30 documents, create embeddings, store in ChromaDB.
+   • For a given disease, query the vector index, select up to 3 most relevant chunks, and send them to Anthropic.
+   • Ask the LLM to produce the same answer (side effects + document names) but only from the retrieved chunks.
+
+the output should be written to a file that include the file name and side effect description and the time and tokens spent on finding the answers.
+the agent will be called from a main.py

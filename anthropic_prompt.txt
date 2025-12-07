@@ -1,0 +1,14 @@
+Create an agent using Python named critical_fact_checker that:
+
+1. Reads all 6 text files (document_1.txt through document_6.txt) in test1 folder.
+2. Reads metadata.txt to get the ground truth critical fact for each document.
+3. Uses Anthropic’s API to process each document with the prompt:
+   "Identify the single most important factual statement in this text."
+4. Compares the model’s extracted fact to the ground truth stored in metadata.txt.
+5. Generates a result table with columns:
+   - Document Name
+   - Model Extracted Fact
+   - Ground Truth Fact
+   - Similarity Score
+6. Writes the result table into a file named results.txt.
+7. the agent will be called from a main.py

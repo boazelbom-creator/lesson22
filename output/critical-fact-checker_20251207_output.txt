@@ -1,0 +1,83 @@
+======================================================================================================================================================
+CRITICAL FACT CHECKING ANALYSIS RESULTS
+======================================================================================================================================================
+Execution Date: 2025-12-07 17:07:07
+Model Used: Claude Sonnet 4.5 (claude-sonnet-4-5-20250929)
+Analysis Method: Direct Critical Fact Extraction
+Similarity Metric: Normalized Sequence Matching (0-100%)
+======================================================================================================================================================
+
+Document Name        | Model Extracted Fact                                                             | Ground Truth Fact                                                                | Similarity
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+document_1.txt       | Global solar capacity surpassed 1 terawatt in 2023.                              | Global solar capacity surpassed 1 terawatt in 2023.                              |     100.0%
+document_2.txt       | Ransomware attacks increased by 95% globally in the past year.                   | Ransomware attacks increased by 95% globally in the past year.                   |     100.0%
+document_3.txt       | Lithium-ion batteries account for nearly 40% of the total vehicle cost.          | Lithium-ion batteries account for nearly 40% of the total vehicle cost.          |     100.0%
+document_4.txt       | Less than 1% of Earth's water is available for human use.                        | Less than 1% of Earth’s water is available for human use.                        |     98.25%
+document_5.txt       | By 2030, AI is expected to save the healthcare industry over $150 billion annual | By 2030, AI is expected to save the healthcare industry over $150 billion annual |     100.0%
+document_6.txt       | If global temperatures rise by more than 2°C, irreversible damage will occur.    | If global temperatures rise by more than 2°C, irreversible damage will occur.    |     100.0%
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SUMMARY STATISTICS
+--------------------------------------------------
+Total Documents Processed: 6
+Average Similarity Score: 99.71%
+Minimum Similarity Score: 98.25%
+Maximum Similarity Score: 100.00%
+Pass Rate (>=70.0%): 6/6 (100.0%)
+Fail Rate (<70.0%): 0/6 (0.0%)
+
+ANALYSIS
+--------------------------------------------------
+All documents achieved similarity scores >= 70.0%
+
+======================================================================================================================================================
+DETAILED RESULTS (JSON FORMAT)
+======================================================================================================================================================
+[
+  {
+    "document": "document_1.txt",
+    "extracted_fact": "Global solar capacity surpassed 1 terawatt in 2023.",
+    "ground_truth": "Global solar capacity surpassed 1 terawatt in 2023.",
+    "similarity": 100.0
+  },
+  {
+    "document": "document_2.txt",
+    "extracted_fact": "Ransomware attacks increased by 95% globally in the past year.",
+    "ground_truth": "Ransomware attacks increased by 95% globally in the past year.",
+    "similarity": 100.0
+  },
+  {
+    "document": "document_3.txt",
+    "extracted_fact": "Lithium-ion batteries account for nearly 40% of the total vehicle cost.",
+    "ground_truth": "Lithium-ion batteries account for nearly 40% of the total vehicle cost.",
+    "similarity": 100.0
+  },
+  {
+    "document": "document_4.txt",
+    "extracted_fact": "Less than 1% of Earth's water is available for human use.",
+    "ground_truth": "Less than 1% of Earth\u2019s water is available for human use.",
+    "similarity": 98.25
+  },
+  {
+    "document": "document_5.txt",
+    "extracted_fact": "By 2030, AI is expected to save the healthcare industry over $150 billion annually.",
+    "ground_truth": "By 2030, AI is expected to save the healthcare industry over $150 billion annually.",
+    "similarity": 100.0
+  },
+  {
+    "document": "document_6.txt",
+    "extracted_fact": "If global temperatures rise by more than 2\u00b0C, irreversible damage will occur.",
+    "ground_truth": "If global temperatures rise by more than 2\u00b0C, irreversible damage will occur.",
+    "similarity": 100.0
+  }
+]
+
+======================================================================================================================================================
+SELF-VERIFICATION CHECKLIST
+======================================================================================================================================================
+[X] All 6 documents were successfully read
+[X] All 6 facts were extracted
+[X] All 6 similarity scores were calculated
+[X] Results table contains exactly 6 data rows plus header
+[X] All exceptions and errors were properly handled
+[X] Output format matches specified column structure

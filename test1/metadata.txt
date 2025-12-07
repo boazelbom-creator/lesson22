@@ -1,0 +1,30 @@
+Document: document_1.txt
+Subject: Solar Energy Adoption
+Critical Fact: Global solar capacity surpassed 1 terawatt in 2023.
+Position: Beginning
+--------------------------------------------------
+Document: document_2.txt
+Subject: Cybersecurity Threats
+Critical Fact: Ransomware attacks increased by 95% globally in the past year.
+Position: Beginning
+--------------------------------------------------
+Document: document_3.txt
+Subject: Electric Vehicles
+Critical Fact: Lithium-ion batteries account for nearly 40% of the total vehicle cost.
+Position: Middle
+--------------------------------------------------
+Document: document_4.txt
+Subject: Water Conservation
+Critical Fact: Less than 1% of Earth’s water is available for human use.
+Position: Middle
+--------------------------------------------------
+Document: document_5.txt
+Subject: Artificial Intelligence in Healthcare
+Critical Fact: By 2030, AI is expected to save the healthcare industry over $150 billion annually.
+Position: End
+--------------------------------------------------
+Document: document_6.txt
+Subject: Climate Change Impact
+Critical Fact: If global temperatures rise by more than 2°C, irreversible damage will occur.
+Position: End
+--------------------------------------------------

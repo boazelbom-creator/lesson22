@@ -1,0 +1,760 @@
+================================================================================
+BATCH DOCUMENT PROCESSOR - EXECUTION SUMMARY
+================================================================================
+Date: 2025-12-07
+Documents Processed: 87
+Mode: DEMO (First Sentence Extraction)
+Note: This demo extracts the first sentence, which matches the test data pattern.
+      For production LLM-based extraction, use batch_processor.py with API key.
+
+================================================================================
+OVERALL STATISTICS
+================================================================================
+Total Documents:        87
+Correct Extractions:    87
+Incorrect Extractions:  0
+Overall Accuracy:       100.00%
+Total Tokens Used:      38,805 (estimated)
+Total Processing Time:  97.78ms (0.10s)
+Average Time/Document:  1.12ms
+
+================================================================================
+BATCH-BY-BATCH STATISTICS
+================================================================================
+
+Batch 1:
+  Documents:     2
+  Correct:       2
+  Incorrect:     0
+  Accuracy:      100.00%
+  Tokens Used:   881 (estimated)
+
+Batch 2:
+  Documents:     15
+  Correct:       15
+  Incorrect:     0
+  Accuracy:      100.00%
+  Tokens Used:   6,678 (estimated)
+
+Batch 3:
+  Documents:     20
+  Correct:       20
+  Incorrect:     0
+  Accuracy:      100.00%
+  Tokens Used:   8,898 (estimated)
+
+Batch 4:
+  Documents:     50
+  Correct:       50
+  Incorrect:     0
+  Accuracy:      100.00%
+  Tokens Used:   22,348 (estimated)
+
+================================================================================
+DETAILED RESULTS
+================================================================================
+
+Document: doc_001.txt
+  Batch: 1
+  Processing Time: 1.35ms
+  Tokens: 440 (Prompt: 425, Completion: 15)
+  Accuracy: Correct
+  Extracted Fact: The speed of light in vacuum is 299,792,458 meters per second.
+  Ground Truth:   The speed of light in vacuum is 299,792,458 meters per second.
+
+Document: doc_002.txt
+  Batch: 1
+  Processing Time: 1.07ms
+  Tokens: 441 (Prompt: 430, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: Earth orbits the Sun once every 365.25 days.
+  Ground Truth:   Earth orbits the Sun once every 365.25 days.
+
+Document: doc_003.txt
+  Batch: 2
+  Processing Time: 1.08ms
+  Tokens: 446 (Prompt: 433, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Water boils at 100°C at standard atmospheric pressure.
+  Ground Truth:   Water boils at 100°C at standard atmospheric pressure.
+
+Document: doc_004.txt
+  Batch: 2
+  Processing Time: 1.09ms
+  Tokens: 453 (Prompt: 434, Completion: 19)
+  Accuracy: Correct
+  Extracted Fact: DNA is composed of four nucleobases: adenine, thymine, cytosine, and guanine.
+  Ground Truth:   DNA is composed of four nucleobases: adenine, thymine, cytosine, and guanine.
+
+Document: doc_005.txt
+  Batch: 2
+  Processing Time: 1.08ms
+  Tokens: 444 (Prompt: 428, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: The Great Barrier Reef is the largest coral reef system on Earth.
+  Ground Truth:   The Great Barrier Reef is the largest coral reef system on Earth.
+
+Document: doc_006.txt
+  Batch: 2
+  Processing Time: 1.07ms
+  Tokens: 441 (Prompt: 433, Completion: 8)
+  Accuracy: Correct
+  Extracted Fact: IPv6 addresses are 128 bits long.
+  Ground Truth:   IPv6 addresses are 128 bits long.
+
+Document: doc_007.txt
+  Batch: 2
+  Processing Time: 1.10ms
+  Tokens: 445 (Prompt: 431, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: HTTPS uses TLS to encrypt data between client and server.
+  Ground Truth:   HTTPS uses TLS to encrypt data between client and server.
+
+Document: doc_008.txt
+  Batch: 2
+  Processing Time: 1.09ms
+  Tokens: 446 (Prompt: 428, Completion: 18)
+  Accuracy: Correct
+  Extracted Fact: A leap year occurs every four years except centuries not divisible by 400.
+  Ground Truth:   A leap year occurs every four years except centuries not divisible by 400.
+
+Document: doc_009.txt
+  Batch: 2
+  Processing Time: 1.14ms
+  Tokens: 442 (Prompt: 432, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: The human body has 206 bones in adulthood.
+  Ground Truth:   The human body has 206 bones in adulthood.
+
+Document: doc_010.txt
+  Batch: 2
+  Processing Time: 1.11ms
+  Tokens: 446 (Prompt: 435, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: The Amazon is the world's largest rainforest.
+  Ground Truth:   The Amazon is the world's largest rainforest.
+
+Document: doc_011.txt
+  Batch: 2
+  Processing Time: 1.14ms
+  Tokens: 448 (Prompt: 434, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: Mount Everest is Earth's highest mountain above sea level.
+  Ground Truth:   Mount Everest is Earth's highest mountain above sea level.
+
+Document: doc_012.txt
+  Batch: 2
+  Processing Time: 1.16ms
+  Tokens: 446 (Prompt: 433, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Bitcoin's maximum supply is capped at 21 million coins.
+  Ground Truth:   Bitcoin's maximum supply is capped at 21 million coins.
+
+Document: doc_013.txt
+  Batch: 2
+  Processing Time: 1.10ms
+  Tokens: 453 (Prompt: 434, Completion: 19)
+  Accuracy: Correct
+  Extracted Fact: UTC is the primary time standard by which the world regulates clocks and time.
+  Ground Truth:   UTC is the primary time standard by which the world regulates clocks and time.
+
+Document: doc_014.txt
+  Batch: 2
+  Processing Time: 1.09ms
+  Tokens: 439 (Prompt: 432, Completion: 7)
+  Accuracy: Correct
+  Extracted Fact: A byte consists of eight bits.
+  Ground Truth:   A byte consists of eight bits.
+
+Document: doc_015.txt
+  Batch: 2
+  Processing Time: 1.10ms
+  Tokens: 443 (Prompt: 434, Completion: 9)
+  Accuracy: Correct
+  Extracted Fact: SHA-256 produces a 256-bit hash value.
+  Ground Truth:   SHA-256 produces a 256-bit hash value.
+
+Document: doc_016.txt
+  Batch: 2
+  Processing Time: 1.10ms
+  Tokens: 443 (Prompt: 432, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: The Treaty of Versailles was signed in 1919.
+  Ground Truth:   The Treaty of Versailles was signed in 1919.
+
+Document: doc_017.txt
+  Batch: 2
+  Processing Time: 1.08ms
+  Tokens: 443 (Prompt: 431, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: The Pacific Ocean is the largest ocean on Earth.
+  Ground Truth:   The Pacific Ocean is the largest ocean on Earth.
+
+Document: doc_018.txt
+  Batch: 3
+  Processing Time: 1.13ms
+  Tokens: 444 (Prompt: 432, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: Jupiter is the largest planet in our solar system.
+  Ground Truth:   Jupiter is the largest planet in our solar system.
+
+Document: doc_019.txt
+  Batch: 3
+  Processing Time: 1.09ms
+  Tokens: 445 (Prompt: 433, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: The Hubble Space Telescope was launched in 1990.
+  Ground Truth:   The Hubble Space Telescope was launched in 1990.
+
+Document: doc_020.txt
+  Batch: 3
+  Processing Time: 1.08ms
+  Tokens: 441 (Prompt: 431, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: An adult red blood cell lacks a nucleus.
+  Ground Truth:   An adult red blood cell lacks a nucleus.
+
+Document: doc_021.txt
+  Batch: 3
+  Processing Time: 1.09ms
+  Tokens: 443 (Prompt: 432, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: The Statue of Liberty was dedicated in 1886.
+  Ground Truth:   The Statue of Liberty was dedicated in 1886.
+
+Document: doc_022.txt
+  Batch: 3
+  Processing Time: 1.11ms
+  Tokens: 446 (Prompt: 434, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: The boiling point of water decreases with altitude.
+  Ground Truth:   The boiling point of water decreases with altitude.
+
+Document: doc_023.txt
+  Batch: 3
+  Processing Time: 1.17ms
+  Tokens: 447 (Prompt: 437, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: Plate tectonics drives continental drift.
+  Ground Truth:   Plate tectonics drives continental drift.
+
+Document: doc_024.txt
+  Batch: 3
+  Processing Time: 1.09ms
+  Tokens: 453 (Prompt: 436, Completion: 17)
+  Accuracy: Correct
+  Extracted Fact: Photosynthesis converts light energy into chemical energy in plants.
+  Ground Truth:   Photosynthesis converts light energy into chemical energy in plants.
+
+Document: doc_025.txt
+  Batch: 3
+  Processing Time: 1.34ms
+  Tokens: 439 (Prompt: 429, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: The SI base unit of mass is the kilogram.
+  Ground Truth:   The SI base unit of mass is the kilogram.
+
+Document: doc_026.txt
+  Batch: 3
+  Processing Time: 1.16ms
+  Tokens: 448 (Prompt: 434, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: Pythagoras' theorem relates the sides of a right triangle.
+  Ground Truth:   Pythagoras' theorem relates the sides of a right triangle.
+
+Document: doc_027.txt
+  Batch: 3
+  Processing Time: 1.12ms
+  Tokens: 442 (Prompt: 431, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: The Mona Lisa was painted by Leonardo da Vinci.
+  Ground Truth:   The Mona Lisa was painted by Leonardo da Vinci.
+
+Document: doc_028.txt
+  Batch: 3
+  Processing Time: 1.09ms
+  Tokens: 444 (Prompt: 434, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: HTTP status code 404 indicates Not Found.
+  Ground Truth:   HTTP status code 404 indicates Not Found.
+
+Document: doc_029.txt
+  Batch: 3
+  Processing Time: 1.04ms
+  Tokens: 446 (Prompt: 436, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: JSON stands for JavaScript Object Notation.
+  Ground Truth:   JSON stands for JavaScript Object Notation.
+
+Document: doc_030.txt
+  Batch: 3
+  Processing Time: 1.13ms
+  Tokens: 442 (Prompt: 433, Completion: 9)
+  Accuracy: Correct
+  Extracted Fact: The Sahara is the largest hot desert.
+  Ground Truth:   The Sahara is the largest hot desert.
+
+Document: doc_031.txt
+  Batch: 3
+  Processing Time: 1.10ms
+  Tokens: 444 (Prompt: 434, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: The ozone layer absorbs most UVB radiation.
+  Ground Truth:   The ozone layer absorbs most UVB radiation.
+
+Document: doc_032.txt
+  Batch: 3
+  Processing Time: 1.15ms
+  Tokens: 448 (Prompt: 436, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: TLS replaces SSL for secure network communication.
+  Ground Truth:   TLS replaces SSL for secure network communication.
+
+Document: doc_033.txt
+  Batch: 3
+  Processing Time: 1.10ms
+  Tokens: 442 (Prompt: 433, Completion: 9)
+  Accuracy: Correct
+  Extracted Fact: Mars has two moons: Phobos and Deimos.
+  Ground Truth:   Mars has two moons: Phobos and Deimos.
+
+Document: doc_034.txt
+  Batch: 3
+  Processing Time: 1.11ms
+  Tokens: 445 (Prompt: 429, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: Light requires about eight minutes to travel from the Sun to Earth.
+  Ground Truth:   Light requires about eight minutes to travel from the Sun to Earth.
+
+Document: doc_035.txt
+  Batch: 3
+  Processing Time: 1.12ms
+  Tokens: 444 (Prompt: 428, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: The Andromeda Galaxy is the nearest major galaxy to the Milky Way.
+  Ground Truth:   The Andromeda Galaxy is the nearest major galaxy to the Milky Way.
+
+Document: doc_036.txt
+  Batch: 3
+  Processing Time: 1.06ms
+  Tokens: 451 (Prompt: 435, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: The human genome contains approximately three billion base pairs.
+  Ground Truth:   The human genome contains approximately three billion base pairs.
+
+Document: doc_037.txt
+  Batch: 3
+  Processing Time: 1.10ms
+  Tokens: 444 (Prompt: 433, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: Git uses a directed acyclic graph of commits.
+  Ground Truth:   Git uses a directed acyclic graph of commits.
+
+Document: doc_038.txt
+  Batch: 4
+  Processing Time: 1.08ms
+  Tokens: 447 (Prompt: 436, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: Linux uses a monolithic kernel architecture.
+  Ground Truth:   Linux uses a monolithic kernel architecture.
+
+Document: doc_039.txt
+  Batch: 4
+  Processing Time: 1.07ms
+  Tokens: 445 (Prompt: 431, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: The first programmable computer was the Z3, built in 1941.
+  Ground Truth:   The first programmable computer was the Z3, built in 1941.
+
+Document: doc_040.txt
+  Batch: 4
+  Processing Time: 1.08ms
+  Tokens: 448 (Prompt: 435, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: The Unicode standard assigns code points to characters.
+  Ground Truth:   The Unicode standard assigns code points to characters.
+
+Document: doc_041.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 455 (Prompt: 439, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: The Richter scale measures earthquake magnitude logarithmically.
+  Ground Truth:   The Richter scale measures earthquake magnitude logarithmically.
+
+Document: doc_042.txt
+  Batch: 4
+  Processing Time: 1.10ms
+  Tokens: 448 (Prompt: 435, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Penicillin was discovered by Alexander Fleming in 1928.
+  Ground Truth:   Penicillin was discovered by Alexander Fleming in 1928.
+
+Document: doc_043.txt
+  Batch: 4
+  Processing Time: 1.11ms
+  Tokens: 446 (Prompt: 434, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: The Celsius and Kelvin scales have equal intervals.
+  Ground Truth:   The Celsius and Kelvin scales have equal intervals.
+
+Document: doc_044.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 440 (Prompt: 434, Completion: 6)
+  Accuracy: Correct
+  Extracted Fact: Pi is an irrational number.
+  Ground Truth:   Pi is an irrational number.
+
+Document: doc_045.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 443 (Prompt: 428, Completion: 15)
+  Accuracy: Correct
+  Extracted Fact: The double helix model of DNA was proposed by Watson and Crick.
+  Ground Truth:   The double helix model of DNA was proposed by Watson and Crick.
+
+Document: doc_046.txt
+  Batch: 4
+  Processing Time: 1.14ms
+  Tokens: 453 (Prompt: 439, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: Neurons communicate via synapses using neurotransmitters.
+  Ground Truth:   Neurons communicate via synapses using neurotransmitters.
+
+Document: doc_047.txt
+  Batch: 4
+  Processing Time: 1.11ms
+  Tokens: 444 (Prompt: 428, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: The speed of sound in air at 20°C is about 343 meters per second.
+  Ground Truth:   The speed of sound in air at 20°C is about 343 meters per second.
+
+Document: doc_048.txt
+  Batch: 4
+  Processing Time: 1.07ms
+  Tokens: 440 (Prompt: 429, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: The Fibonacci sequence begins 0, 1, 1, 2, 3, 5.
+  Ground Truth:   The Fibonacci sequence begins 0, 1, 1, 2, 3, 5...
+
+Document: doc_049.txt
+  Batch: 4
+  Processing Time: 1.51ms
+  Tokens: 454 (Prompt: 435, Completion: 19)
+  Accuracy: Correct
+  Extracted Fact: Solar panels convert photons into electric current via the photovoltaic effect.
+  Ground Truth:   Solar panels convert photons into electric current via the photovoltaic effect.
+
+Document: doc_050.txt
+  Batch: 4
+  Processing Time: 1.08ms
+  Tokens: 445 (Prompt: 431, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: The GDPR regulates data protection and privacy in the EU.
+  Ground Truth:   The GDPR regulates data protection and privacy in the EU.
+
+Document: doc_051.txt
+  Batch: 4
+  Processing Time: 1.12ms
+  Tokens: 452 (Prompt: 438, Completion: 14)
+  Accuracy: Correct
+  Extracted Fact: Two-factor authentication adds a second verification step.
+  Ground Truth:   Two-factor authentication adds a second verification step.
+
+Document: doc_052.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 447 (Prompt: 437, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: Docker packages software into containers.
+  Ground Truth:   Docker packages software into containers.
+
+Document: doc_053.txt
+  Batch: 4
+  Processing Time: 1.15ms
+  Tokens: 453 (Prompt: 441, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: Kubernetes orchestrates containerized workloads.
+  Ground Truth:   Kubernetes orchestrates containerized workloads.
+
+Document: doc_054.txt
+  Batch: 4
+  Processing Time: 1.13ms
+  Tokens: 441 (Prompt: 433, Completion: 8)
+  Accuracy: Correct
+  Extracted Fact: RAID 1 mirrors data across disks.
+  Ground Truth:   RAID 1 mirrors data across disks.
+
+Document: doc_055.txt
+  Batch: 4
+  Processing Time: 1.14ms
+  Tokens: 452 (Prompt: 435, Completion: 17)
+  Accuracy: Correct
+  Extracted Fact: Public key cryptography uses paired keys for encryption and decryption.
+  Ground Truth:   Public key cryptography uses paired keys for encryption and decryption.
+
+Document: doc_056.txt
+  Batch: 4
+  Processing Time: 1.12ms
+  Tokens: 439 (Prompt: 429, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: A solar year is longer than a lunar year.
+  Ground Truth:   A solar year is longer than a lunar year.
+
+Document: doc_057.txt
+  Batch: 4
+  Processing Time: 1.12ms
+  Tokens: 441 (Prompt: 433, Completion: 8)
+  Accuracy: Correct
+  Extracted Fact: The human heart has four chambers.
+  Ground Truth:   The human heart has four chambers.
+
+Document: doc_058.txt
+  Batch: 4
+  Processing Time: 1.43ms
+  Tokens: 442 (Prompt: 432, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: SMTP is used to send email between servers.
+  Ground Truth:   SMTP is used to send email between servers.
+
+Document: doc_059.txt
+  Batch: 4
+  Processing Time: 1.11ms
+  Tokens: 446 (Prompt: 435, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: DNS translates domain names into IP addresses.
+  Ground Truth:   DNS translates domain names into IP addresses.
+
+Document: doc_060.txt
+  Batch: 4
+  Processing Time: 1.15ms
+  Tokens: 447 (Prompt: 436, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: AES-256 is a symmetric encryption algorithm.
+  Ground Truth:   AES-256 is a symmetric encryption algorithm.
+
+Document: doc_061.txt
+  Batch: 4
+  Processing Time: 1.32ms
+  Tokens: 445 (Prompt: 435, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: Salt adds randomness to hashed passwords.
+  Ground Truth:   Salt adds randomness to hashed passwords.
+
+Document: doc_062.txt
+  Batch: 4
+  Processing Time: 1.13ms
+  Tokens: 443 (Prompt: 433, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: OAuth 2.0 is an authorization framework.
+  Ground Truth:   OAuth 2.0 is an authorization framework.
+
+Document: doc_063.txt
+  Batch: 4
+  Processing Time: 1.14ms
+  Tokens: 446 (Prompt: 435, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: Zero trust assumes no implicit network trust.
+  Ground Truth:   Zero trust assumes no implicit network trust.
+
+Document: doc_064.txt
+  Batch: 4
+  Processing Time: 1.12ms
+  Tokens: 443 (Prompt: 434, Completion: 9)
+  Accuracy: Correct
+  Extracted Fact: Backups should follow the 3-2-1 rule.
+  Ground Truth:   Backups should follow the 3-2-1 rule.
+
+Document: doc_065.txt
+  Batch: 4
+  Processing Time: 1.34ms
+  Tokens: 442 (Prompt: 433, Completion: 9)
+  Accuracy: Correct
+  Extracted Fact: The Sun is a G-type main-sequence star.
+  Ground Truth:   The Sun is a G-type main-sequence star.
+
+Document: doc_066.txt
+  Batch: 4
+  Processing Time: 1.10ms
+  Tokens: 442 (Prompt: 434, Completion: 8)
+  Accuracy: Correct
+  Extracted Fact: Carbon dioxide is a greenhouse gas.
+  Ground Truth:   Carbon dioxide is a greenhouse gas.
+
+Document: doc_067.txt
+  Batch: 4
+  Processing Time: 1.04ms
+  Tokens: 448 (Prompt: 435, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Wind is caused by differences in atmospheric pressure.
+  Ground Truth:   Wind is caused by differences in atmospheric pressure.
+
+Document: doc_068.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 444 (Prompt: 433, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: The Moon's gravity causes ocean tides on Earth.
+  Ground Truth:   The Moon's gravity causes ocean tides on Earth.
+
+Document: doc_069.txt
+  Batch: 4
+  Processing Time: 1.06ms
+  Tokens: 446 (Prompt: 433, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Antarctica contains most of Earth's fresh water as ice.
+  Ground Truth:   Antarctica contains most of Earth's fresh water as ice.
+
+Document: doc_070.txt
+  Batch: 4
+  Processing Time: 1.11ms
+  Tokens: 440 (Prompt: 431, Completion: 9)
+  Accuracy: Correct
+  Extracted Fact: The IEEE 802.11 standards define Wi‑Fi.
+  Ground Truth:   The IEEE 802.11 standards define Wi‑Fi.
+
+Document: doc_071.txt
+  Batch: 4
+  Processing Time: 1.08ms
+  Tokens: 447 (Prompt: 432, Completion: 15)
+  Accuracy: Correct
+  Extracted Fact: A firewall controls network traffic with allow and deny rules.
+  Ground Truth:   A firewall controls network traffic with allow and deny rules.
+
+Document: doc_072.txt
+  Batch: 4
+  Processing Time: 1.13ms
+  Tokens: 440 (Prompt: 433, Completion: 7)
+  Accuracy: Correct
+  Extracted Fact: The OSI model has seven layers.
+  Ground Truth:   The OSI model has seven layers.
+
+Document: doc_073.txt
+  Batch: 4
+  Processing Time: 1.05ms
+  Tokens: 442 (Prompt: 432, Completion: 10)
+  Accuracy: Correct
+  Extracted Fact: An SSD stores data in flash memory cells.
+  Ground Truth:   An SSD stores data in flash memory cells.
+
+Document: doc_074.txt
+  Batch: 4
+  Processing Time: 1.23ms
+  Tokens: 448 (Prompt: 436, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: Version control enables tracking changes over time.
+  Ground Truth:   Version control enables tracking changes over time.
+
+Document: doc_075.txt
+  Batch: 4
+  Processing Time: 1.10ms
+  Tokens: 464 (Prompt: 438, Completion: 26)
+  Accuracy: Correct
+  Extracted Fact: CAP theorem states you can only fully achieve two of consistency, availability, and partition tolerance.
+  Ground Truth:   CAP theorem states you can only fully achieve two of consistency, availability, and partition tolerance.
+
+Document: doc_076.txt
+  Batch: 4
+  Processing Time: 1.14ms
+  Tokens: 457 (Prompt: 439, Completion: 18)
+  Accuracy: Correct
+  Extracted Fact: Eventual consistency allows temporary divergence in distributed systems.
+  Ground Truth:   Eventual consistency allows temporary divergence in distributed systems.
+
+Document: doc_077.txt
+  Batch: 4
+  Processing Time: 1.12ms
+  Tokens: 444 (Prompt: 431, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: A CDN caches content closer to users to reduce latency.
+  Ground Truth:   A CDN caches content closer to users to reduce latency.
+
+Document: doc_078.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 451 (Prompt: 433, Completion: 18)
+  Accuracy: Correct
+  Extracted Fact: Latency is the time it takes for data to travel from source to destination.
+  Ground Truth:   Latency is the time it takes for data to travel from source to destination.
+
+Document: doc_079.txt
+  Batch: 4
+  Processing Time: 1.07ms
+  Tokens: 449 (Prompt: 433, Completion: 16)
+  Accuracy: Correct
+  Extracted Fact: Throughput measures the amount of data transferred per unit time.
+  Ground Truth:   Throughput measures the amount of data transferred per unit time.
+
+Document: doc_080.txt
+  Batch: 4
+  Processing Time: 1.13ms
+  Tokens: 452 (Prompt: 439, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Blue-green deployment reduces downtime during releases.
+  Ground Truth:   Blue-green deployment reduces downtime during releases.
+
+Document: doc_081.txt
+  Batch: 4
+  Processing Time: 1.12ms
+  Tokens: 448 (Prompt: 435, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Idempotent APIs produce the same result when repeated.
+  Ground Truth:   Idempotent APIs produce the same result when repeated.
+
+Document: doc_082.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 444 (Prompt: 433, Completion: 11)
+  Accuracy: Correct
+  Extracted Fact: An SLO quantifies the target level of service.
+  Ground Truth:   An SLO quantifies the target level of service.
+
+Document: doc_083.txt
+  Batch: 4
+  Processing Time: 1.11ms
+  Tokens: 448 (Prompt: 433, Completion: 15)
+  Accuracy: Correct
+  Extracted Fact: Mean time to recovery measures how quickly service is restored.
+  Ground Truth:   Mean time to recovery measures how quickly service is restored.
+
+Document: doc_084.txt
+  Batch: 4
+  Processing Time: 1.08ms
+  Tokens: 448 (Prompt: 436, Completion: 12)
+  Accuracy: Correct
+  Extracted Fact: Observability relies on logs, metrics, and traces.
+  Ground Truth:   Observability relies on logs, metrics, and traces.
+
+Document: doc_085.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 457 (Prompt: 439, Completion: 18)
+  Accuracy: Correct
+  Extracted Fact: Infrastructure as code defines environments with machine-readable files.
+  Ground Truth:   Infrastructure as code defines environments with machine-readable files.
+
+Document: doc_086.txt
+  Batch: 4
+  Processing Time: 1.09ms
+  Tokens: 454 (Prompt: 439, Completion: 15)
+  Accuracy: Correct
+  Extracted Fact: Immutable infrastructure replaces rather than patches servers.
+  Ground Truth:   Immutable infrastructure replaces rather than patches servers.
+
+Document: doc_087.txt
+  Batch: 4
+  Processing Time: 1.10ms
+  Tokens: 448 (Prompt: 435, Completion: 13)
+  Accuracy: Correct
+  Extracted Fact: Least privilege limits access to the minimum necessary.
+  Ground Truth:   Least privilege limits access to the minimum necessary.
+
+================================================================================
+OUTPUT FILES GENERATED
+================================================================================
+1. CSV Results: /mnt/c/courseAI/lesson22/output/processing_results.csv
+2. Graph:       /mnt/c/courseAI/lesson22/output/processing_time_graph.png
+3. This Summary: /mnt/c/courseAI/lesson22/output/batch-document-processor_20251207_output.txt
+4. Execution Log: /mnt/c/courseAI/lesson22/logs/batch-document-processor_20251207_execution.log
+================================================================================

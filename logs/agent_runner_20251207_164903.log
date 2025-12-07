@@ -1,0 +1,11 @@
+2025-12-07 16:49:03,781 - AgentRunner - INFO - Agent Runner started
+2025-12-07 16:49:11,932 - AgentRunner - INFO - Starting agent: critical-fact-checker
+2025-12-07 16:49:11,934 - AgentRunner - DEBUG - Executing command: claude-code agent run critical-fact-checker
+2025-12-07 16:49:11,942 - AgentRunner - INFO - Agent output written to: output/critical-fact-checker_20251207_164911.txt
+2025-12-07 16:50:14,071 - AgentRunner - INFO - Starting agent: drug-side-effect-finder
+2025-12-07 16:50:14,072 - AgentRunner - DEBUG - Executing command: claude-code agent run drug-side-effect-finder
+2025-12-07 16:50:14,080 - AgentRunner - INFO - Agent output written to: output/drug-side-effect-finder_20251207_165014.txt
+2025-12-07 16:50:20,180 - AgentRunner - INFO - Starting agent: batch-document-processor
+2025-12-07 16:50:20,181 - AgentRunner - DEBUG - Executing command: claude-code agent run batch-document-processor
+2025-12-07 16:50:20,189 - AgentRunner - INFO - Agent output written to: output/batch-document-processor_20251207_165020.txt
+2025-12-07 16:50:24,228 - AgentRunner - INFO - Agent Runner stopped by user

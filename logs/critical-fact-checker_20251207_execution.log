@@ -1,0 +1,38 @@
+[2025-12-07 17:07:07] [INFO] ================================================================================
+[2025-12-07 17:07:07] [INFO] CRITICAL FACT CHECKING ANALYSIS PIPELINE - STARTING
+[2025-12-07 17:07:07] [INFO] ================================================================================
+[2025-12-07 17:07:07] [INFO] Starting document reading process...
+[2025-12-07 17:07:07] [INFO] Successfully read document_1.txt (733 characters)
+[2025-12-07 17:07:07] [INFO] Successfully read document_2.txt (735 characters)
+[2025-12-07 17:07:07] [INFO] Successfully read document_3.txt (691 characters)
+[2025-12-07 17:07:07] [INFO] Successfully read document_4.txt (634 characters)
+[2025-12-07 17:07:07] [INFO] Successfully read document_5.txt (670 characters)
+[2025-12-07 17:07:07] [INFO] Successfully read document_6.txt (654 characters)
+[2025-12-07 17:07:07] [INFO] Successfully read all 6 documents
+[2025-12-07 17:07:07] [INFO] Parsing metadata.txt for ground truth facts...
+[2025-12-07 17:07:07] [INFO] Ground truth for document_1.txt: Global solar capacity surpassed 1 terawatt in 2023.
+[2025-12-07 17:07:07] [INFO] Ground truth for document_2.txt: Ransomware attacks increased by 95% globally in the past year.
+[2025-12-07 17:07:07] [INFO] Ground truth for document_3.txt: Lithium-ion batteries account for nearly 40% of the total vehicle cost.
+[2025-12-07 17:07:07] [INFO] Ground truth for document_4.txt: Less than 1% of Earth’s water is available for human use.
+[2025-12-07 17:07:07] [INFO] Ground truth for document_5.txt: By 2030, AI is expected to save the healthcare industry over $150 billion annually.
+[2025-12-07 17:07:07] [INFO] Ground truth for document_6.txt: If global temperatures rise by more than 2°C, irreversible damage will occur.
+[2025-12-07 17:07:07] [INFO] Successfully parsed 6 ground truth entries
+[2025-12-07 17:07:07] [INFO] Extracting critical facts from documents...
+[2025-12-07 17:07:07] [INFO] Extracted fact from document_1.txt
+[2025-12-07 17:07:07] [INFO] Extracted fact from document_2.txt
+[2025-12-07 17:07:07] [INFO] Extracted fact from document_3.txt
+[2025-12-07 17:07:07] [INFO] Extracted fact from document_4.txt
+[2025-12-07 17:07:07] [INFO] Extracted fact from document_5.txt
+[2025-12-07 17:07:07] [INFO] Extracted fact from document_6.txt
+[2025-12-07 17:07:07] [INFO] Successfully extracted facts from all 6 documents
+[2025-12-07 17:07:07] [INFO] Processing all documents and calculating similarities...
+[2025-12-07 17:07:07] [INFO] Processed document_1.txt - Similarity: 100.0%
+[2025-12-07 17:07:07] [INFO] Processed document_2.txt - Similarity: 100.0%
+[2025-12-07 17:07:07] [INFO] Processed document_3.txt - Similarity: 100.0%
+[2025-12-07 17:07:07] [INFO] Processed document_4.txt - Similarity: 98.25%
+[2025-12-07 17:07:07] [INFO] Processed document_5.txt - Similarity: 100.0%
+[2025-12-07 17:07:07] [INFO] Processed document_6.txt - Similarity: 100.0%
+[2025-12-07 17:07:07] [INFO] Generating results report...
+[2025-12-07 17:07:07] [INFO] Saving results to /mnt/c/courseAI/lesson22/output/critical-fact-checker_20251207_output.txt...
+[2025-12-07 17:07:07] [INFO] Results saved successfully to /mnt/c/courseAI/lesson22/output/critical-fact-checker_20251207_output.txt
+[2025-12-07 17:07:07] [INFO] Saving logs to /mnt/c/courseAI/lesson22/logs/critical-fact-checker_20251207_execution.log...

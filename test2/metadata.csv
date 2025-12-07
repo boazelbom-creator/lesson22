@@ -1,0 +1,88 @@
+index,filename,critical_fact,word_count
+1,doc_001.txt,"The speed of light in vacuum is 299,792,458 meters per second.",200
+2,doc_002.txt,Earth orbits the Sun once every 365.25 days.,200
+3,doc_003.txt,Water boils at 100°C at standard atmospheric pressure.,200
+4,doc_004.txt,"DNA is composed of four nucleobases: adenine, thymine, cytosine, and guanine.",200
+5,doc_005.txt,The Great Barrier Reef is the largest coral reef system on Earth.,200
+6,doc_006.txt,IPv6 addresses are 128 bits long.,200
+7,doc_007.txt,HTTPS uses TLS to encrypt data between client and server.,200
+8,doc_008.txt,A leap year occurs every four years except centuries not divisible by 400.,200
+9,doc_009.txt,The human body has 206 bones in adulthood.,200
+10,doc_010.txt,The Amazon is the world's largest rainforest.,200
+11,doc_011.txt,Mount Everest is Earth's highest mountain above sea level.,200
+12,doc_012.txt,Bitcoin's maximum supply is capped at 21 million coins.,200
+13,doc_013.txt,UTC is the primary time standard by which the world regulates clocks and time.,200
+14,doc_014.txt,A byte consists of eight bits.,200
+15,doc_015.txt,SHA-256 produces a 256-bit hash value.,200
+16,doc_016.txt,The Treaty of Versailles was signed in 1919.,200
+17,doc_017.txt,The Pacific Ocean is the largest ocean on Earth.,200
+18,doc_018.txt,Jupiter is the largest planet in our solar system.,200
+19,doc_019.txt,The Hubble Space Telescope was launched in 1990.,200
+20,doc_020.txt,An adult red blood cell lacks a nucleus.,200
+21,doc_021.txt,The Statue of Liberty was dedicated in 1886.,200
+22,doc_022.txt,The boiling point of water decreases with altitude.,200
+23,doc_023.txt,Plate tectonics drives continental drift.,200
+24,doc_024.txt,Photosynthesis converts light energy into chemical energy in plants.,200
+25,doc_025.txt,The SI base unit of mass is the kilogram.,200
+26,doc_026.txt,Pythagoras' theorem relates the sides of a right triangle.,200
+27,doc_027.txt,The Mona Lisa was painted by Leonardo da Vinci.,200
+28,doc_028.txt,HTTP status code 404 indicates Not Found.,200
+29,doc_029.txt,JSON stands for JavaScript Object Notation.,200
+30,doc_030.txt,The Sahara is the largest hot desert.,200
+31,doc_031.txt,The ozone layer absorbs most UVB radiation.,200
+32,doc_032.txt,TLS replaces SSL for secure network communication.,200
+33,doc_033.txt,Mars has two moons: Phobos and Deimos.,200
+34,doc_034.txt,Light requires about eight minutes to travel from the Sun to Earth.,200
+35,doc_035.txt,The Andromeda Galaxy is the nearest major galaxy to the Milky Way.,200
+36,doc_036.txt,The human genome contains approximately three billion base pairs.,200
+37,doc_037.txt,Git uses a directed acyclic graph of commits.,200
+38,doc_038.txt,Linux uses a monolithic kernel architecture.,200
+39,doc_039.txt,"The first programmable computer was the Z3, built in 1941.",200
+40,doc_040.txt,The Unicode standard assigns code points to characters.,200
+41,doc_041.txt,The Richter scale measures earthquake magnitude logarithmically.,200
+42,doc_042.txt,Penicillin was discovered by Alexander Fleming in 1928.,200
+43,doc_043.txt,The Celsius and Kelvin scales have equal intervals.,200
+44,doc_044.txt,Pi is an irrational number.,200
+45,doc_045.txt,The double helix model of DNA was proposed by Watson and Crick.,200
+46,doc_046.txt,Neurons communicate via synapses using neurotransmitters.,200
+47,doc_047.txt,The speed of sound in air at 20°C is about 343 meters per second.,200
+48,doc_048.txt,"The Fibonacci sequence begins 0, 1, 1, 2, 3, 5...",200
+49,doc_049.txt,Solar panels convert photons into electric current via the photovoltaic effect.,200
+50,doc_050.txt,The GDPR regulates data protection and privacy in the EU.,200
+51,doc_051.txt,Two-factor authentication adds a second verification step.,200
+52,doc_052.txt,Docker packages software into containers.,200
+53,doc_053.txt,Kubernetes orchestrates containerized workloads.,200
+54,doc_054.txt,RAID 1 mirrors data across disks.,200
+55,doc_055.txt,Public key cryptography uses paired keys for encryption and decryption.,200
+56,doc_056.txt,A solar year is longer than a lunar year.,200
+57,doc_057.txt,The human heart has four chambers.,200
+58,doc_058.txt,SMTP is used to send email between servers.,200
+59,doc_059.txt,DNS translates domain names into IP addresses.,200
+60,doc_060.txt,AES-256 is a symmetric encryption algorithm.,200
+61,doc_061.txt,Salt adds randomness to hashed passwords.,200
+62,doc_062.txt,OAuth 2.0 is an authorization framework.,200
+63,doc_063.txt,Zero trust assumes no implicit network trust.,200
+64,doc_064.txt,Backups should follow the 3-2-1 rule.,200
+65,doc_065.txt,The Sun is a G-type main-sequence star.,200
+66,doc_066.txt,Carbon dioxide is a greenhouse gas.,200
+67,doc_067.txt,Wind is caused by differences in atmospheric pressure.,200
+68,doc_068.txt,The Moon's gravity causes ocean tides on Earth.,200
+69,doc_069.txt,Antarctica contains most of Earth's fresh water as ice.,200
+70,doc_070.txt,The IEEE 802.11 standards define Wi‑Fi.,200
+71,doc_071.txt,A firewall controls network traffic with allow and deny rules.,200
+72,doc_072.txt,The OSI model has seven layers.,200
+73,doc_073.txt,An SSD stores data in flash memory cells.,200
+74,doc_074.txt,Version control enables tracking changes over time.,200
+75,doc_075.txt,"CAP theorem states you can only fully achieve two of consistency, availability, and partition tolerance.",200
+76,doc_076.txt,Eventual consistency allows temporary divergence in distributed systems.,200
+77,doc_077.txt,A CDN caches content closer to users to reduce latency.,200
+78,doc_078.txt,Latency is the time it takes for data to travel from source to destination.,200
+79,doc_079.txt,Throughput measures the amount of data transferred per unit time.,200
+80,doc_080.txt,Blue-green deployment reduces downtime during releases.,200
+81,doc_081.txt,Idempotent APIs produce the same result when repeated.,200
+82,doc_082.txt,An SLO quantifies the target level of service.,200
+83,doc_083.txt,Mean time to recovery measures how quickly service is restored.,200
+84,doc_084.txt,"Observability relies on logs, metrics, and traces.",200
+85,doc_085.txt,Infrastructure as code defines environments with machine-readable files.,200
+86,doc_086.txt,Immutable infrastructure replaces rather than patches servers.,200
+87,doc_087.txt,Least privilege limits access to the minimum necessary.,200

@@ -1,0 +1,88 @@
+filename,batch,processing_time_ms,prompt_tokens,completion_tokens,total_tokens,cumulative_tokens_batch,cumulative_tokens_global,extracted_fact,ground_truth_fact,accurate
+doc_001.txt,1,1.35,425,15,440,440,440,"The speed of light in vacuum is 299,792,458 meters per second.","The speed of light in vacuum is 299,792,458 meters per second.",Correct
+doc_002.txt,1,1.07,430,11,441,881,881,Earth orbits the Sun once every 365.25 days.,Earth orbits the Sun once every 365.25 days.,Correct
+doc_003.txt,2,1.08,433,13,446,446,1327,Water boils at 100°C at standard atmospheric pressure.,Water boils at 100°C at standard atmospheric pressure.,Correct
+doc_004.txt,2,1.09,434,19,453,899,1780,"DNA is composed of four nucleobases: adenine, thymine, cytosine, and guanine.","DNA is composed of four nucleobases: adenine, thymine, cytosine, and guanine.",Correct
+doc_005.txt,2,1.08,428,16,444,1343,2224,The Great Barrier Reef is the largest coral reef system on Earth.,The Great Barrier Reef is the largest coral reef system on Earth.,Correct
+doc_006.txt,2,1.07,433,8,441,1784,2665,IPv6 addresses are 128 bits long.,IPv6 addresses are 128 bits long.,Correct
+doc_007.txt,2,1.1,431,14,445,2229,3110,HTTPS uses TLS to encrypt data between client and server.,HTTPS uses TLS to encrypt data between client and server.,Correct
+doc_008.txt,2,1.09,428,18,446,2675,3556,A leap year occurs every four years except centuries not divisible by 400.,A leap year occurs every four years except centuries not divisible by 400.,Correct
+doc_009.txt,2,1.14,432,10,442,3117,3998,The human body has 206 bones in adulthood.,The human body has 206 bones in adulthood.,Correct
+doc_010.txt,2,1.11,435,11,446,3563,4444,The Amazon is the world's largest rainforest.,The Amazon is the world's largest rainforest.,Correct
+doc_011.txt,2,1.14,434,14,448,4011,4892,Mount Everest is Earth's highest mountain above sea level.,Mount Everest is Earth's highest mountain above sea level.,Correct
+doc_012.txt,2,1.16,433,13,446,4457,5338,Bitcoin's maximum supply is capped at 21 million coins.,Bitcoin's maximum supply is capped at 21 million coins.,Correct
+doc_013.txt,2,1.1,434,19,453,4910,5791,UTC is the primary time standard by which the world regulates clocks and time.,UTC is the primary time standard by which the world regulates clocks and time.,Correct
+doc_014.txt,2,1.09,432,7,439,5349,6230,A byte consists of eight bits.,A byte consists of eight bits.,Correct
+doc_015.txt,2,1.1,434,9,443,5792,6673,SHA-256 produces a 256-bit hash value.,SHA-256 produces a 256-bit hash value.,Correct
+doc_016.txt,2,1.1,432,11,443,6235,7116,The Treaty of Versailles was signed in 1919.,The Treaty of Versailles was signed in 1919.,Correct
+doc_017.txt,2,1.08,431,12,443,6678,7559,The Pacific Ocean is the largest ocean on Earth.,The Pacific Ocean is the largest ocean on Earth.,Correct
+doc_018.txt,3,1.13,432,12,444,444,8003,Jupiter is the largest planet in our solar system.,Jupiter is the largest planet in our solar system.,Correct
+doc_019.txt,3,1.09,433,12,445,889,8448,The Hubble Space Telescope was launched in 1990.,The Hubble Space Telescope was launched in 1990.,Correct
+doc_020.txt,3,1.08,431,10,441,1330,8889,An adult red blood cell lacks a nucleus.,An adult red blood cell lacks a nucleus.,Correct
+doc_021.txt,3,1.09,432,11,443,1773,9332,The Statue of Liberty was dedicated in 1886.,The Statue of Liberty was dedicated in 1886.,Correct
+doc_022.txt,3,1.11,434,12,446,2219,9778,The boiling point of water decreases with altitude.,The boiling point of water decreases with altitude.,Correct
+doc_023.txt,3,1.17,437,10,447,2666,10225,Plate tectonics drives continental drift.,Plate tectonics drives continental drift.,Correct
+doc_024.txt,3,1.09,436,17,453,3119,10678,Photosynthesis converts light energy into chemical energy in plants.,Photosynthesis converts light energy into chemical energy in plants.,Correct
+doc_025.txt,3,1.34,429,10,439,3558,11117,The SI base unit of mass is the kilogram.,The SI base unit of mass is the kilogram.,Correct
+doc_026.txt,3,1.16,434,14,448,4006,11565,Pythagoras' theorem relates the sides of a right triangle.,Pythagoras' theorem relates the sides of a right triangle.,Correct
+doc_027.txt,3,1.12,431,11,442,4448,12007,The Mona Lisa was painted by Leonardo da Vinci.,The Mona Lisa was painted by Leonardo da Vinci.,Correct
+doc_028.txt,3,1.09,434,10,444,4892,12451,HTTP status code 404 indicates Not Found.,HTTP status code 404 indicates Not Found.,Correct
+doc_029.txt,3,1.04,436,10,446,5338,12897,JSON stands for JavaScript Object Notation.,JSON stands for JavaScript Object Notation.,Correct
+doc_030.txt,3,1.13,433,9,442,5780,13339,The Sahara is the largest hot desert.,The Sahara is the largest hot desert.,Correct
+doc_031.txt,3,1.1,434,10,444,6224,13783,The ozone layer absorbs most UVB radiation.,The ozone layer absorbs most UVB radiation.,Correct
+doc_032.txt,3,1.15,436,12,448,6672,14231,TLS replaces SSL for secure network communication.,TLS replaces SSL for secure network communication.,Correct
+doc_033.txt,3,1.1,433,9,442,7114,14673,Mars has two moons: Phobos and Deimos.,Mars has two moons: Phobos and Deimos.,Correct
+doc_034.txt,3,1.11,429,16,445,7559,15118,Light requires about eight minutes to travel from the Sun to Earth.,Light requires about eight minutes to travel from the Sun to Earth.,Correct
+doc_035.txt,3,1.12,428,16,444,8003,15562,The Andromeda Galaxy is the nearest major galaxy to the Milky Way.,The Andromeda Galaxy is the nearest major galaxy to the Milky Way.,Correct
+doc_036.txt,3,1.06,435,16,451,8454,16013,The human genome contains approximately three billion base pairs.,The human genome contains approximately three billion base pairs.,Correct
+doc_037.txt,3,1.1,433,11,444,8898,16457,Git uses a directed acyclic graph of commits.,Git uses a directed acyclic graph of commits.,Correct
+doc_038.txt,4,1.08,436,11,447,447,16904,Linux uses a monolithic kernel architecture.,Linux uses a monolithic kernel architecture.,Correct
+doc_039.txt,4,1.07,431,14,445,892,17349,"The first programmable computer was the Z3, built in 1941.","The first programmable computer was the Z3, built in 1941.",Correct
+doc_040.txt,4,1.08,435,13,448,1340,17797,The Unicode standard assigns code points to characters.,The Unicode standard assigns code points to characters.,Correct
+doc_041.txt,4,1.09,439,16,455,1795,18252,The Richter scale measures earthquake magnitude logarithmically.,The Richter scale measures earthquake magnitude logarithmically.,Correct
+doc_042.txt,4,1.1,435,13,448,2243,18700,Penicillin was discovered by Alexander Fleming in 1928.,Penicillin was discovered by Alexander Fleming in 1928.,Correct
+doc_043.txt,4,1.11,434,12,446,2689,19146,The Celsius and Kelvin scales have equal intervals.,The Celsius and Kelvin scales have equal intervals.,Correct
+doc_044.txt,4,1.09,434,6,440,3129,19586,Pi is an irrational number.,Pi is an irrational number.,Correct
+doc_045.txt,4,1.09,428,15,443,3572,20029,The double helix model of DNA was proposed by Watson and Crick.,The double helix model of DNA was proposed by Watson and Crick.,Correct
+doc_046.txt,4,1.14,439,14,453,4025,20482,Neurons communicate via synapses using neurotransmitters.,Neurons communicate via synapses using neurotransmitters.,Correct
+doc_047.txt,4,1.11,428,16,444,4469,20926,The speed of sound in air at 20°C is about 343 meters per second.,The speed of sound in air at 20°C is about 343 meters per second.,Correct
+doc_048.txt,4,1.07,429,11,440,4909,21366,"The Fibonacci sequence begins 0, 1, 1, 2, 3, 5.","The Fibonacci sequence begins 0, 1, 1, 2, 3, 5...",Correct
+doc_049.txt,4,1.51,435,19,454,5363,21820,Solar panels convert photons into electric current via the photovoltaic effect.,Solar panels convert photons into electric current via the photovoltaic effect.,Correct
+doc_050.txt,4,1.08,431,14,445,5808,22265,The GDPR regulates data protection and privacy in the EU.,The GDPR regulates data protection and privacy in the EU.,Correct
+doc_051.txt,4,1.12,438,14,452,6260,22717,Two-factor authentication adds a second verification step.,Two-factor authentication adds a second verification step.,Correct
+doc_052.txt,4,1.09,437,10,447,6707,23164,Docker packages software into containers.,Docker packages software into containers.,Correct
+doc_053.txt,4,1.15,441,12,453,7160,23617,Kubernetes orchestrates containerized workloads.,Kubernetes orchestrates containerized workloads.,Correct
+doc_054.txt,4,1.13,433,8,441,7601,24058,RAID 1 mirrors data across disks.,RAID 1 mirrors data across disks.,Correct
+doc_055.txt,4,1.14,435,17,452,8053,24510,Public key cryptography uses paired keys for encryption and decryption.,Public key cryptography uses paired keys for encryption and decryption.,Correct
+doc_056.txt,4,1.12,429,10,439,8492,24949,A solar year is longer than a lunar year.,A solar year is longer than a lunar year.,Correct
+doc_057.txt,4,1.12,433,8,441,8933,25390,The human heart has four chambers.,The human heart has four chambers.,Correct
+doc_058.txt,4,1.43,432,10,442,9375,25832,SMTP is used to send email between servers.,SMTP is used to send email between servers.,Correct
+doc_059.txt,4,1.11,435,11,446,9821,26278,DNS translates domain names into IP addresses.,DNS translates domain names into IP addresses.,Correct
+doc_060.txt,4,1.15,436,11,447,10268,26725,AES-256 is a symmetric encryption algorithm.,AES-256 is a symmetric encryption algorithm.,Correct
+doc_061.txt,4,1.32,435,10,445,10713,27170,Salt adds randomness to hashed passwords.,Salt adds randomness to hashed passwords.,Correct
+doc_062.txt,4,1.13,433,10,443,11156,27613,OAuth 2.0 is an authorization framework.,OAuth 2.0 is an authorization framework.,Correct
+doc_063.txt,4,1.14,435,11,446,11602,28059,Zero trust assumes no implicit network trust.,Zero trust assumes no implicit network trust.,Correct
+doc_064.txt,4,1.12,434,9,443,12045,28502,Backups should follow the 3-2-1 rule.,Backups should follow the 3-2-1 rule.,Correct
+doc_065.txt,4,1.34,433,9,442,12487,28944,The Sun is a G-type main-sequence star.,The Sun is a G-type main-sequence star.,Correct
+doc_066.txt,4,1.1,434,8,442,12929,29386,Carbon dioxide is a greenhouse gas.,Carbon dioxide is a greenhouse gas.,Correct
+doc_067.txt,4,1.04,435,13,448,13377,29834,Wind is caused by differences in atmospheric pressure.,Wind is caused by differences in atmospheric pressure.,Correct
+doc_068.txt,4,1.09,433,11,444,13821,30278,The Moon's gravity causes ocean tides on Earth.,The Moon's gravity causes ocean tides on Earth.,Correct
+doc_069.txt,4,1.06,433,13,446,14267,30724,Antarctica contains most of Earth's fresh water as ice.,Antarctica contains most of Earth's fresh water as ice.,Correct
+doc_070.txt,4,1.11,431,9,440,14707,31164,The IEEE 802.11 standards define Wi‑Fi.,The IEEE 802.11 standards define Wi‑Fi.,Correct
+doc_071.txt,4,1.08,432,15,447,15154,31611,A firewall controls network traffic with allow and deny rules.,A firewall controls network traffic with allow and deny rules.,Correct
+doc_072.txt,4,1.13,433,7,440,15594,32051,The OSI model has seven layers.,The OSI model has seven layers.,Correct
+doc_073.txt,4,1.05,432,10,442,16036,32493,An SSD stores data in flash memory cells.,An SSD stores data in flash memory cells.,Correct
+doc_074.txt,4,1.23,436,12,448,16484,32941,Version control enables tracking changes over time.,Version control enables tracking changes over time.,Correct
+doc_075.txt,4,1.1,438,26,464,16948,33405,"CAP theorem states you can only fully achieve two of consistency, availability, and partition tolerance.","CAP theorem states you can only fully achieve two of consistency, availability, and partition tolerance.",Correct
+doc_076.txt,4,1.14,439,18,457,17405,33862,Eventual consistency allows temporary divergence in distributed systems.,Eventual consistency allows temporary divergence in distributed systems.,Correct
+doc_077.txt,4,1.12,431,13,444,17849,34306,A CDN caches content closer to users to reduce latency.,A CDN caches content closer to users to reduce latency.,Correct
+doc_078.txt,4,1.09,433,18,451,18300,34757,Latency is the time it takes for data to travel from source to destination.,Latency is the time it takes for data to travel from source to destination.,Correct
+doc_079.txt,4,1.07,433,16,449,18749,35206,Throughput measures the amount of data transferred per unit time.,Throughput measures the amount of data transferred per unit time.,Correct
+doc_080.txt,4,1.13,439,13,452,19201,35658,Blue-green deployment reduces downtime during releases.,Blue-green deployment reduces downtime during releases.,Correct
+doc_081.txt,4,1.12,435,13,448,19649,36106,Idempotent APIs produce the same result when repeated.,Idempotent APIs produce the same result when repeated.,Correct
+doc_082.txt,4,1.09,433,11,444,20093,36550,An SLO quantifies the target level of service.,An SLO quantifies the target level of service.,Correct
+doc_083.txt,4,1.11,433,15,448,20541,36998,Mean time to recovery measures how quickly service is restored.,Mean time to recovery measures how quickly service is restored.,Correct
+doc_084.txt,4,1.08,436,12,448,20989,37446,"Observability relies on logs, metrics, and traces.","Observability relies on logs, metrics, and traces.",Correct
+doc_085.txt,4,1.09,439,18,457,21446,37903,Infrastructure as code defines environments with machine-readable files.,Infrastructure as code defines environments with machine-readable files.,Correct
+doc_086.txt,4,1.09,439,15,454,21900,38357,Immutable infrastructure replaces rather than patches servers.,Immutable infrastructure replaces rather than patches servers.,Correct
+doc_087.txt,4,1.1,435,13,448,22348,38805,Least privilege limits access to the minimum necessary.,Least privilege limits access to the minimum necessary.,Correct
